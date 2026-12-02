@@ -22,7 +22,8 @@ A list of great game engines written in Swift.
 
 Libraries that help you work with cross-platform GPU APIs.
 
-* [Adobe Swan](https://github.com/adobe/swan) – A cross-platform Swift API for WebGPU
+* [SAGA](https://github.com/AdaEngine/SAGA) - A native cross-platform Swift API, inspired by WebGPU spec and shader compiler.
+* [Adobe Swan](https://github.com/adobe/swan) – A cross-platform bridge to Swift API for WebGPU Dawn
 * [Swift-WebGPU](https://github.com/henrybetts/swift-webgpu) – Swift bindings for WebGPU
 * [Substrate](https://github.com/troughton/Substrate) – A cross-platform render-graph based rendering system written in Swift
 * [Swift Vulkan](https://github.com/ctreffs/SwiftVulkan) - Swift Vulkan SDK bindings for macOS and Linux
