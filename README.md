@@ -56,10 +56,11 @@ UI frameworks and libraries that can be useful for game interfaces.
 
 * [Swift ImGui](https://github.com/ctreffs/SwiftImGui) – Swift wrapper around Dear imgui for macOS, iOS, Linux and Windows
 
-### 🎯 Scripting Languages
+### 🎯 Scripting Languages and bindings
 
 Scripting languages embeddable in a Swift game
 
+* [SwiftGodot](https://github.com/migueldeicaza/SwiftGodot) - Swift bindings to Godot.
 * [Gravity Swift](https://github.com/AdaEngine/gravity-lang) – Gravity Programming Language with Swift bindings.
 
 ### 🧰 Utils
